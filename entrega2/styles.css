@@ -1,0 +1,23 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+input[type="number"] {
+  width: 80px;
+  margin: 5px;
+}
+.producto-inputs {
+  margin-bottom: 10px;
+}
+#resultado {
+  margin-top: 20px;
+  padding: 10px;
+  border: 1px solid rosybrown;
+}
